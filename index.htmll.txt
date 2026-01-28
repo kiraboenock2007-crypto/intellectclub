@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intellect Club</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      transition: background 1s ease-in-out;
+    }
+    header {
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      background: rgba(30,58,138,0.8);
+    }
+    .logo {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: white;
+      color: #1e3a8a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      font-weight: bold;
+      margin: 0 auto 10px;
+    }
+    main {
+      max-width: 800px;
+      margin: 30px auto;
+      background: rgba(255,255,255,0.95);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+    h2 {
+      color: #4c1d95;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    p.note {
+      text-align: center;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    iframe {
+      width: 100%;
+      height: 700px;
+      border: none;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      margin: 30px 0 15px;
+      color: #444;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .news-post {
+      background:#f3f4f6;
+      padding:15px;
+      border-radius:8px;
+      margin-bottom:15px;
+    }
+    .news-post h3 {
+      margin-top:0;
+      color:#1e3a8a;
+    }
+    .news-post p {
+      color:#333;
+    }
+  </style>
+</head>
+<body>  <header>
+    <div class="logo">IC</div>
+    <h1>Intellect Club</h1>
+    <p>Where Talent Meets Intelligence</p>
+  </header>  <main>
+    <h2>Membership Registration</h2>
+    <p class="note">Fill in the form below to join the Intellect Club</p>
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfExampleFormLink/viewform?embedded=true">Loading…</iframe><h2 style="margin-top:40px;">About Intellect Club</h2>
+<p style="line-height:1.8; color:#333;">
+  Intellect Club is a community of talented and intelligent individuals focused on creativity, innovation, leadership, and positive impact. The club provides a safe space for members to discover, develop, and showcase their talents while learning from one another.
+</p>
+
+<h2 style="margin-top:40px;">Club Leadership</h2>
+<ul style="line-height:1.8; color:#333;">
+  <li><strong>Founder:</strong> Kakembo Enock</li>
+  <li><strong>Chairperson:</strong> To be appointed</li>
+  <li><strong>Secretary:</strong> To be appointed</li>
+  <li><strong>Treasurer:</strong> To be appointed</li>
+</ul>
+
+<h2 style="margin-top:40px;">Club Rules</h2>
+<ul style="line-height:1.8; color:#333;">
+  <li>All members must respect one another at all times.</li>
+  <li>Talents shared in the club should be positive and legal.</li>
+  <li>Active participation in club activities is encouraged.</li>
+  <li>No discrimination based on gender, tribe, or religion.</li>
+  <li>Follow leadership decisions for the good of the club.</li>
+</ul>
+
+<h2 style="margin-top:40px;">Gallery</h2>
+<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:15px;">
+  <img src="https://via.placeholder.com/300x200?text=Talent+Show" style="width:100%; border-radius:8px;" />
+  <img src="https://via.placeholder.com/300x200?text=Debate+Session" style="width:100%; border-radius:8px;" />
+  <img src="https://via.placeholder.com/300x200?text=Innovation+Day" style="width:100%; border-radius:8px;" />
+</div>
+
+<h2 style="margin-top:40px;">Events & Announcements</h2>
+<ul style="line-height:1.8; color:#333;">
+  <li><strong>Monthly Talent Day:</strong> Every last Saturday of the month</li>
+  <li><strong>Leadership Training:</strong> First week of every term</li>
+  <li><strong>Debate Competition:</strong> Date to be announced</li>
+</ul>
+
+<h2 style="margin-top:40px;">News & Posts (Dynamic)</h2>
+<div id="news-container"></div>
+
+<h2 style="margin-top:40px;">Admin Login (Simple)</h2>
+<p style="color:#555;">For club administrators only (demo version)</p>
+<form onsubmit="event.preventDefault(); alert('Admin access demo only');">
+  <label>Username</label>
+  <input type="text" required />
+  <label>Password</label>
+  <input type="password" required />
+  <button type="submit">Login</button>
+</form>
+
+<h2 style="margin-top:40px;">Contact Us</h2>
+<p style="text-align:center;">
+  <a href="https://wa.me/256700000000?text=Hello%20Intellect%20Club,%20I%20would%20like%20to%20join" target="_blank" style="display:inline-block; background:#25D366; color:white; padding:12px 20px; border-radius:6px; text-decoration:none; font-weight:bold;">
+    📱 Chat with us on WhatsApp
+  </a>
+</p>
+
+  </main>  <footer>
+    Created by Kakembo Enock
+  </footer>  <script>
+    // Dynamic Wallpaper every 5 seconds
+    const wallpapers = [
+      'https://via.placeholder.com/1920x1080/1e3a8a/ffffff?text=Wall+1',
+      'https://via.placeholder.com/1920x1080/6d28d9/ffffff?text=Wall+2',
+      'https://via.placeholder.com/1920x1080/9333ea/ffffff?text=Wall+3'
+    ];
+    let index = 0;
+    setInterval(() => {
+      document.body.style.background = `url(${wallpapers[index]}) center/cover no-repeat`;
+      index = (index + 1) % wallpapers.length;
+    }, 5000);
+
+    // Fetch news dynamically from Google Sheets (demo example)
+    const news = [
+      {title: 'Welcome to the Club!', content: 'Our first club meeting will be held on February 15th. All registered members are encouraged to attend.'},
+      {title: 'Talent Competition Announced', content: 'The first monthly talent competition will showcase singing, coding, and art. Registration ends February 10th.'}
+    ];
+    const newsContainer = document.getElementById('news-container');
+    news.forEach(item => {
+      const div = document.createElement('div');
+      div.className = 'news-post';
+      div.innerHTML = `<h3>${item.title}</h3><p>${item.content}</p>`;
+      newsContainer.appendChild(div);
+    });
+  </script></body>
+</html>
